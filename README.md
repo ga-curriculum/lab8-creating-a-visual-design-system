@@ -6,7 +6,7 @@ In this lab, you’ll create your first reusable visual design system: a structu
 
 You’ll begin by defining foundational design tokens (colors, fonts, spacing units), then create a small reusable style guide using CSS variables. You’ll then use an AI assistant to critique the clarity and visual consistency of your design system. Finally, you'll document your design principles so future contributors can use them effectively.
 
-By the end of this lab, you’ll understand how modern teams create design systems and how to apply consistency at scale.
+By the end of this lab, you’ll understand how modern teams create design systems and how to apply consistency at scale. 
 
 ---
 
