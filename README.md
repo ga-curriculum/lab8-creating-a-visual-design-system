@@ -6,7 +6,7 @@ In this lab, you’ll create your first reusable visual design system: a structu
 
 You’ll begin by defining foundational design tokens (colors, fonts, spacing units), then create a small reusable style guide using CSS variables. You’ll then use an AI assistant to critique the clarity and visual consistency of your design system. Finally, you'll document your design principles so future contributors can use them effectively.
 
-By the end of this lab, you’ll understand how modern teams create design systems and how to apply consistency at scale. 
+By the end of this lab, you’ll understand how modern teams create design systems and how to apply consistency to your code. 
 
 ---
 
@@ -35,19 +35,11 @@ Before beginning this lab, ensure you have:
 
 ## **Setup Instructions**
 
-1. Create a new project folder:
-
-   ```bash
-   mkdir lab3_1_design_system
-   cd lab3_1_design_system
-   ```
-
+1. Create a new project folder named lab3_1_design_system and open it
 2. Create the following starter files:
-
    * `index.html`
    * `styles.css`
    * `design-system.md` (for documentation)
-
 3. Open the folder in your editor.
 
 ---
@@ -82,10 +74,9 @@ In this lab you will:
 
 4. Ask an AI assistant to critique your design system for:
 
-   * Contrast
+   * Accessibility
    * Clarity
    * Naming consistency
-   * Scalability
 
 5. Document design principles in your `design-system.md`
 
@@ -233,7 +224,6 @@ Open `design-system.md` and document:
 5. **Design Principles**
    * Consistency
    * Accessibility
-   * Scalability
    * Clarity
 
 ### **Tasks**
@@ -245,11 +235,10 @@ Open `design-system.md` and document:
 
 # **Reflection Questions**
 
-1. How does defining design tokens improve scalability and consistency?
+1. How does defining design tokens improve your code?
 2. What tradeoffs did you consider when choosing your color palette?
 3. How did AI critique influence your final design?
-4. Which parts of your design system feel easiest to scale? Hardest?
-5. If you were building a full design system, what would be the next components to add?
+5. If you were building a full design, what would be the next components to add?
 
 ---
 
